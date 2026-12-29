@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "หมึก",
+      "hasCanvas": false,
+      "bodyTextLen": 572,
+      "bodyTextHash": "a77e014c73941de16337ef81b2b87321604d047d65a14f2f96b4b2f156f19e24",
+      "bodyTextPrefix": "หมึก 3 โน้ต สมุดส่วนตัวบนเครื่องนี้ โน้ตใหม่ ยินดีต้อนรับสู่หมึก",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "หมึก",
+      "hasCanvas": false,
+      "bodyTextLen": 492,
+      "bodyTextHash": "e5763c589c7beac7055a9201f78f9da5d75826c4a3e6bd63a3c6041342ac0dd3",
+      "bodyTextPrefix": "หมึก 3 โน้ต สมุดส่วนตัวบนเครื่องนี้ โน้ตใหม่ ยินดีต้อนรับสู่หมึก",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

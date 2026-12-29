@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React-19">
   <img src="https://img.shields.io/badge/_-TypeScript-111111?style=flat-square" alt="TypeScript">
   <img src="https://img.shields.io/badge/_-Vite-111111?style=flat-square" alt="Vite">
+  <img src="https://img.shields.io/badge/_-TanStack%20Start-111111?style=flat-square" alt="TanStack Start">
 </p>
 
 <p align="center">
@@ -55,24 +56,28 @@ npm install
 npm run dev
 ```
 
-เปิด [http://127.0.0.1:5173](http://127.0.0.1:5173)
+เปิด [http://localhost:8080](http://localhost:8080)
 
 | คำสั่ง | การทำงาน |
 | --- | --- |
-| `npm run dev` | เปิดเซิร์ฟเวอร์สำหรับพัฒนา |
-| `npm run build` | ตรวจชนิดข้อมูลด้วย `tsc -b` แล้วสร้างไฟล์ด้วย `vite build` |
-| `npm run preview` | เปิดดูไฟล์ที่ build แล้ว |
-| `npm run lint` | ตรวจโค้ดด้วย oxlint |
+| `npm run dev` | เปิดเซิร์ฟเวอร์สำหรับพัฒนาที่พอร์ต 8080 |
+| `npm run build` | สร้างไฟล์สำหรับใช้งานจริงด้วย `vite build` แล้วรัน migration (ข้ามถ้าไม่ได้ตั้ง `DATABASE_URL`) |
+| `npm run preview` | เปิดดูไฟล์ที่ build แล้วที่พอร์ต 8081 |
+| `npm run typecheck` | ตรวจชนิดข้อมูลด้วย `tsc --noEmit` |
+| `npm run lint` | ตรวจโค้ดด้วย ESLint |
+| `npm test` | รันเทสต์ด้วย `node --test` |
 
 ## ทำงานอย่างไร
 
-React 19 + TypeScript + Vite + Tailwind CSS 4
+TanStack Start (React 19 + TanStack Router) + TypeScript + Vite + Tailwind CSS 4 สร้างด้วยตัวสร้างแอปของ grok.com โค้ดในรีโปนี้คือซอร์สต้นฉบับจากตัวสร้างแอปนั้น
 
-โน้ต โน้ตที่เปิดอยู่ และโหมดเขียน/ดูตัวอย่าง เก็บรวมกันใน `localStorage` ที่คีย์ `muek.notebook.v1` ตอนโหลด ข้อมูลจะถูกตรวจรูปแบบ โน้ตที่รูปแบบไม่ถูกต้องจะถูกข้าม
+แอปมีหน้าเดียวที่ `src/routes/index.tsx` ซึ่งแสดง `src/components/notes-app.tsx` ส่วนหน้าตาและตรรกะของโน้ตอยู่ในไฟล์นี้ และตัวแสดงผลมาร์กดาวน์อยู่ใน `src/components/markdown-view.tsx`
+
+โน้ต โน้ตที่เปิดอยู่ และโหมดเขียน/ดูตัวอย่าง เก็บรวมกันใน `localStorage` ที่คีย์ `muek.notebook.v1` ตอนโหลด ข้อมูลจะถูกตรวจรูปแบบ โน้ตที่รูปแบบไม่ถูกต้องจะถูกข้าม ไม่ต้องใช้เซิร์ฟเวอร์หรือฐานข้อมูล ระบบล็อกอินและฐานข้อมูลที่ติดมากับโครงของตัวสร้างแอปถูกปิดไว้ (`VITE_AUTH_ENABLED` เป็น `false`)
 
 ตัวแสดงผลมาร์กดาวน์เขียนขึ้นเองแบบเบา ๆ รองรับเฉพาะไวยากรณ์ที่ใช้บ่อย และลิงก์หรือรูปภาพต้องขึ้นต้นด้วย `http://` หรือ `https://`
 
-หน้าเว็บเผยแพร่บน GitHub Pages จาก branch `gh-pages`
+หน้าเว็บเผยแพร่บน GitHub Pages จาก branch `gh-pages` โดย build ซอร์สนี้เป็นเว็บแบบ static สำหรับ path `/Muek-TH/`
 
 ## FAQ
 
